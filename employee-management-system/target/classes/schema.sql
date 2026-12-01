@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS employee_db;
+USE employee_db;
+
+CREATE TABLE IF NOT EXISTS employee (
+    empno INT PRIMARY KEY AUTO_INCREMENT,
+    emp_name VARCHAR(100) NOT NULL,
+    doj DATE NOT NULL,
+    gender VARCHAR(10) NOT NULL,
+    bsalary DECIMAL(10,2) NOT NULL
+);
